@@ -1,0 +1,7 @@
+{
+  "name": "tally-expense-tracker",
+  "version": "1.0.0",
+  "description": "A fast, private expense tracker that runs entirely in your browser.",
+  "keywords": ["expense-tracker", "budget", "pwa", "vanilla-js", "privacy"],
+  "license": "MIT"
+}
