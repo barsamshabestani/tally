@@ -130,7 +130,7 @@ See the "LICENSE" (LICENSE) file for more information.
 
 <div align="center">👨‍💻 About the Developer
 
-Barsam Shabestani
+Barsam Shabestani (برسام شبستانی)
 
 Software Developer & Creator of Tally
 
