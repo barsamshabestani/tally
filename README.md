@@ -1,55 +1,148 @@
-<div align="center">
+<div align="center">🧾 TALLY
 
-# 🧾 Tally
+Your Money. Your Data. Your Control.
 
-**A fast, private expense tracker. No backend, no sign-up, no tracking.**
+A modern, lightweight, privacy-first personal expense tracker.
 
-[Live demo](https://YOUR-USERNAME.github.io/tally/) · [Report a bug](../../issues/new?template=bug_report.md) · [Request a feature](../../issues/new?template=feature_request.md)
+Designed & Developed by Barsam Shabestani
 
-![license](https://img.shields.io/badge/license-MIT-1f8a70) ![deps](https://img.shields.io/badge/dependencies-0-1f8a70) ![pwa](https://img.shields.io/badge/PWA-installable-1f8a70)
+"Live Demo" (https://barsamshabestani.github.io/tally/) · "GitHub Repository" (https://github.com/barsamshabestani/tally) · "Report an Issue" (../../issues)
 
-</div>
+"License" (https://img.shields.io/badge/License-MIT-16a085?style=for-the-badge)
+"Dependencies" (https://img.shields.io/badge/Dependencies-Zero-3498db?style=for-the-badge)
+"PWA" (https://img.shields.io/badge/PWA-Ready-8e44ad?style=for-the-badge)
 
-## Why Tally?
+</div>---
 
-Most expense apps want an account and your data on their server. Tally runs entirely in your browser and keeps everything in `localStorage`. Nothing is uploaded, ever.
+✨ About Tally
 
-## Features
+Tally is a simple yet powerful personal finance management application built to help people take control of their daily spending.
 
-- Add expenses with category, note and date
-- Monthly budget with a live "left to spend" bar
-- Category donut chart and 6-month spending bars
-- Search, delete, and browse month by month
-- Multiple currencies
-- Export to CSV, plus JSON backup and restore
-- Dark mode and mobile-friendly layout
-- Installable as an app and works offline (PWA)
-- Zero dependencies: plain HTML, CSS and JavaScript
+Created by Barsam Shabestani, Tally combines a clean interface, useful financial insights, and a privacy-first architecture to deliver a smooth expense-tracking experience.
 
-## Screenshot
+No accounts. No subscriptions. No unnecessary complexity.
 
-Add a screenshot here: `![Tally](assets/screenshot.png)`
+Just you and your finances.
 
-## Run it
+🚀 Features
 
-Double-click `index.html`, or use the launcher for your system (`open-tally.bat` on Windows, `open-tally.command` on macOS, `open-tally.sh` on Linux). No install, no server, no internet needed.
+- Expense Management — Add, edit, search, and delete transactions.
+- Smart Categories — Organize expenses with categories, notes, and dates.
+- Monthly Budget — Set a monthly budget and track your remaining balance.
+- Visual Analytics — Explore spending patterns with interactive charts.
+- Multiple Currencies — Manage expenses in different currencies.
+- Data Export — Export financial records to CSV.
+- Backup & Restore — Save and restore your data using JSON.
+- Dark Mode — Enjoy a comfortable interface in low-light environments.
+- Progressive Web App — Install Tally on supported devices.
+- Offline Support — Access your expense tracker without an internet connection.
 
-## Deploy free on GitHub Pages
+🔒 Privacy First
 
-The included workflow in `.github/workflows/pages.yml` deploys on every push to `main`.
-Go to **Settings → Pages → Source: GitHub Actions** once, and you're live.
+Your financial information belongs to you.
 
-## Project structure
+Tally is designed with privacy at its core:
 
-See [CONTRIBUTING.md](CONTRIBUTING.md#project-structure).
+- No account registration.
+- No backend server.
+- No cloud-based data storage.
+- No tracking or analytics services.
+- Data stored locally in your browser using localStorage.
 
-## Roadmap
+Your data stays on your device.
+
+🛠️ Built With
+
+Technology| Purpose
+HTML5| Application structure
+CSS3| Modern responsive interface
+JavaScript| Application functionality
+LocalStorage| Local data persistence
+PWA| Installation and offline support
+
+Zero external dependencies. No frameworks required.
+
+📸 Screenshots
+
+Add application screenshots here to showcase the interface.
+
+assets/
+└── screenshot.png
+
+"Tally Application" (assets/screenshot.png)
+
+💻 Getting Started
+
+Getting started with Tally is easy.
+
+1. Clone the repository:
+
+git clone https://github.com/barsamshabestani/tally.git
+
+2. Open the project folder.
+
+3. Launch the application:
+
+- Windows: "open-tally.bat"
+- macOS: "open-tally.command"
+- Linux: "open-tally.sh"
+
+You can also open "index.html" directly in your browser.
+
+No installation or backend setup required.
+
+🌐 Deployment
+
+Tally can be deployed for free using GitHub Pages.
+
+1. Open your repository settings.
+2. Navigate to Pages.
+3. Select GitHub Actions as the deployment source.
+4. Use the included deployment workflow.
+5. Your application will be published when deployment succeeds.
+
+🗺️ Roadmap
+
+Future improvements planned for Tally:
 
 - [ ] Recurring expenses
-- [ ] Per-category budgets
+- [ ] Custom expense categories
+- [ ] Individual category budgets
 - [ ] Persian / RTL interface
-- [ ] Custom categories
+- [ ] More advanced financial analytics
+- [ ] Improved data visualization
 
-## License
+🤝 Contributing
 
-[MIT](LICENSE)
+Contributions, suggestions, and bug reports are welcome.
+
+If you have an idea that could make Tally better, feel free to open an issue or submit a pull request.
+
+Please read "CONTRIBUTING.md" (CONTRIBUTING.md) before contributing.
+
+📄 License
+
+This project is distributed under the MIT License.
+
+See the "LICENSE" (LICENSE) file for more information.
+
+---
+
+<div align="center">👨‍💻 About the Developer
+
+Barsam Shabestani
+
+Software Developer & Creator of Tally
+
+Passionate about building useful, simple, and privacy-focused digital experiences.
+
+"GitHub Profile" (https://github.com/barsamshabestani)
+
+---
+
+Built with passion by Barsam Shabestani.
+
+Take control of your money. Keep control of your data.
+⭐ If you find Tally useful, consider giving this repository a star!
+
+</div>
